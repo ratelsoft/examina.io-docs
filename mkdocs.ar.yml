@@ -54,8 +54,14 @@ nav:
           - إعدادات المؤسسة وهويتها: user-guides/administration/organization-settings.md
       - "المراقبة المستقلة":
           - "اختر مسارك": user-guides/standalone-proctoring/index.md
-          - "تحقّق من قائمة المتعلمين في قاعتين": user-guides/standalone-proctoring/two-classroom-roll-call.md
+          - "إنشاء أول فصل دون منصة لإدارة التعلّم": user-guides/standalone-proctoring/create-first-class.md
+          - "الانضمام إلى فصل في Examina": user-guides/standalone-proctoring/rightful-join-class.md
+          - "الانضمام إلى فصل وإدارته بصفة مدرّس": user-guides/standalone-proctoring/instructor-run-class.md
+          - "إعداد حساب الموظف وفتح القاعة": user-guides/standalone-proctoring/instructor-staff-access.md
+          - "إدارة الغرف الجانبية والعودة إلى القاعة الرئيسية": user-guides/standalone-proctoring/instructor-breakout-rooms.md
+          - "إعداد فصل من Canvas": user-guides/standalone-proctoring/canvas-set-up-class.md
           - "تحديد المتعلمين المتوقع حضورهم في كل قاعة Canvas": user-guides/standalone-proctoring/set-room-rosters.md
+          - "تحقّق من قائمة المتعلمين في قاعتين": user-guides/standalone-proctoring/two-classroom-roll-call.md
   - التكاملات:
       - Moodle LMS: integrations/moodle-lms.md
       - Canvas LMS: integrations/canvas-lms.md

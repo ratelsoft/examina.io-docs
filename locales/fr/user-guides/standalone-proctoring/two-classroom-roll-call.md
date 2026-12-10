@@ -2,7 +2,7 @@
 title: "Faire l’appel dans deux classes"
 description: "Ouvrez deux classes qui vous sont assignées, consultez leurs listes et repérez les apprenants qui n’ont pas encore ouvert l’activité."
 translation_source: user-guides/standalone-proctoring/two-classroom-roll-call.md
-translation_source_sha256: c3074e111b460389eef4563a58521727af740023091785bd06aa056bd7959440
+translation_source_sha256: 1d55d9be8a45d1b43222bcfb1536e10d19e3a6c21d26bf16b3819939cdb9f977
 ---
 
 # Faire l’appel dans deux classes
@@ -10,6 +10,8 @@ translation_source_sha256: c3074e111b460389eef4563a58521727af740023091785bd06aa0
 Ce guide s’adresse au **surveillant assigné**. Avant de commencer, acceptez votre invitation, connectez-vous avec ce compte du personnel et vérifiez que l’administrateur vous a assigné les deux classes liées à la plateforme d’apprentissage. Les captures montrent des apprenants fictifs dans la **Classe Nord** et la **Classe Sud**.
 
 Sélectionnez une capture pour l’afficher en taille réelle.
+
+[Consultez d’abord les guides de surveillance indépendante si la classe ou votre accès sont encore en cours de configuration.](index.md)
 
 ## 1. Ouvrir la vue combinée
 

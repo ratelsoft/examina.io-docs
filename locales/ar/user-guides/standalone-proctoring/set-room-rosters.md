@@ -2,7 +2,7 @@
 title: "تحديد المتعلمين المتوقع حضورهم في كل قاعة Canvas"
 description: "حدّث قائمة متعلمي مقرر Canvas، ثم حدّد مجموعة المتعلمين المتوقع حضورها في كل قاعة على Examina."
 translation_source: user-guides/standalone-proctoring/set-room-rosters.md
-translation_source_sha256: d8eef95595af015737ec724be74b9a325c3e57ed434905978e8f25987b1d1ba0
+translation_source_sha256: af4fb57f7a2ca4a32b1613c9a314a2eef104e58308e73400ecab220e856a28c0
 ---
 
 # تحديد المتعلمين المتوقع حضورهم في كل قاعة Canvas
@@ -10,6 +10,8 @@ translation_source_sha256: d8eef95595af015737ec724be74b9a325c3e57ed434905978e8f2
 اتّبع هذا الدليل بصفتك مسؤولًا في Examina بعد ربط القاعتين بمقرر Canvas المقصود. يجب أن يسمح الإعداد بمشاركة قائمة المسجّلين وأسمائهم مع Examina. يبدأ المثال بقائمة مقرر واحدة وينشئ قائمتين منفصلتين، واحدة لـ**القاعة الشمالية** والأخرى لـ**القاعة الجنوبية**.
 
 اختر أي صورة لعرضها بالحجم الكامل.
+
+[أعدّ الفصل من Canvas قبل تحديد المتعلمين المتوقع حضورهم.](canvas-set-up-class.md)
 
 ## 1. افتح القاعة الأولى وحدّث القائمة
 

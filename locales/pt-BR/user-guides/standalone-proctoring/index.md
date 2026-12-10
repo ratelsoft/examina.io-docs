@@ -1,30 +1,30 @@
 ---
 title: "Guias de fiscalização independente"
-description: "Encontre o fluxo de trabalho de estudantes, instrutores, fiscais e administradores da sala de aula."
+description: "Configure uma aula ao vivo, dê acesso a cada função e siga o guia de estudante, instrutor ou fiscal."
 translation_source: user-guides/standalone-proctoring/index.md
-translation_source_sha256: db7a50592451aae13a8fc5bb2eb01925088fa56375d018995160dbe3c090aa8d
+translation_source_sha256: 1ccd5538c623fde38dfc7e80d9c6e49038bdc8d98ceabcc674bcc6aed76eea4a
 ---
+
 
 # Guias de fiscalização independente
 
-Use a fiscalização independente para preparar, ministrar e acompanhar uma aula. Comece pelo percurso do seu papel na turma. As opções da sala e dos dispositivos dependem das configurações da sua organização.
+## Configure sua primeira aula
 
-## Estudantes
+Comece aqui se você cria a aula. Defina o período de acesso e os requisitos da sala e dê a estudantes, instrutores e fiscais a forma de entrada adequada.
 
-Abra a atividade da aula na plataforma de aprendizagem ou use o convite da sua organização. Reserve tempo para concluir as verificações exibidas na página de entrada. Tenha em mãos o título e o horário de início da aula caso precise falar com o suporte.
+- [Crie sua primeira aula sem um LMS](create-first-class.md). Configure a sala no Examina e envie convites individuais aos estudantes.
 
-## Instrutores
+## Entre, dê a aula ou fiscalize
 
-Abra o convite privado de instrutor para a aula que você vai ministrar. Confirme a sala e teste o microfone, a câmera e os controles de apresentação antes da chegada dos estudantes. Combine os intervalos e as orientações para as salas simultâneas com o fiscal.
+Abra o guia da sua função após receber o convite ou a atribuição da sala.
 
-## Fiscais
+- [Entre em uma aula no Examina](rightful-join-class.md). Os estudantes começam pelo convite ou por uma atividade do Canvas. A verificação de identidade aparece se a organização exigir.
+- [Entre e conduza a aula como instrutor](instructor-run-class.md). Abra seu convite privado. Confira a sala, o horário e os controles antes de receber os estudantes.
+- [Configure sua conta de equipe e abra a sala](instructor-staff-access.md)
+- [Conduza as salas de apoio e volte à sala principal](instructor-breakout-rooms.md)
+- [Confira a chamada de duas salas](two-classroom-roll-call.md). Os fiscais entram no Examina com sua própria conta de equipe e abrem as salas atribuídas.
 
-Entre no Examina com sua própria conta de equipe e abra **Fiscalização independente**. Suas atribuições determinam quais salas você pode fiscalizar.
+## Use uma plataforma de aprendizagem
 
-[Confira a chamada de duas salas](two-classroom-roll-call.md) para alternar entre elas e identificar os estudantes esperados que ainda não abriram a atividade.
-
-## Administradores
-
-Comece no Examina para gerenciar a equipe e os requisitos da aula. Se a aula estiver vinculada a uma plataforma de aprendizagem, confirme que a atividade e a lista de estudantes correspondem ao curso e à sala corretos. Defina quem vai analisar a participação, lidar com exceções e registrar a frequência ou os resultados finais.
-
-[Defina os estudantes esperados para cada sala do Canvas](set-room-rosters.md) quando duas salas usam o mesmo curso.
+- [Configure uma aula pelo Canvas](canvas-set-up-class.md). Siga este caminho se os estudantes começarem em um módulo do Canvas.
+- [Defina os estudantes esperados para cada sala do Canvas](set-room-rosters.md). Use este guia depois de criar duas salas vinculadas à mesma disciplina no Canvas.

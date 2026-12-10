@@ -102,6 +102,13 @@
   background: #1f2d3d;
 }
 
+@media screen and (max-width: 76.2344em) {
+  /* Keep off-canvas controls from widening the viewport below the sidebar breakpoint. */
+  body {
+    overflow-x: clip;
+  }
+}
+
 @media screen and (max-width: 44.9844em) {
   .doc-grid {
     grid-template-columns: 1fr;

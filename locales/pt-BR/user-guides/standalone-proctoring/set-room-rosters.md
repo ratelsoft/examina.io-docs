@@ -2,7 +2,7 @@
 title: "Defina os estudantes esperados para cada sala do Canvas"
 description: "Atualize a lista de estudantes do Canvas e defina grupos separados para duas salas no Examina."
 translation_source: user-guides/standalone-proctoring/set-room-rosters.md
-translation_source_sha256: d8eef95595af015737ec724be74b9a325c3e57ed434905978e8f25987b1d1ba0
+translation_source_sha256: af4fb57f7a2ca4a32b1613c9a314a2eef104e58308e73400ecab220e856a28c0
 ---
 
 # Defina os estudantes esperados para cada sala do Canvas
@@ -10,6 +10,8 @@ translation_source_sha256: d8eef95595af015737ec724be74b9a325c3e57ed434905978e8f2
 Siga este tutorial como administrador do Examina depois de vincular as duas salas ao curso correto no Canvas. A configuração do Canvas precisa compartilhar as matrículas e os nomes dos estudantes com o Examina. O exemplo parte de uma lista de curso e cria chamadas separadas para a **Sala Norte** e a **Sala Sul**.
 
 Selecione uma imagem para vê-la em tamanho real.
+
+[Configure a aula pelo Canvas antes de definir os estudantes esperados.](canvas-set-up-class.md)
 
 ## 1. Abra a primeira sala e atualize a lista
 

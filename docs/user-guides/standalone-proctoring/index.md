@@ -1,28 +1,28 @@
 ---
 title: "Standalone proctoring guides"
-description: "Find the standalone classroom workflow for learners, instructors, invigilators, and administrators."
+description: "Set up a live class, give each role the right access, and follow the learner, instructor, or invigilator walkthrough."
 ---
+
 
 # Standalone proctoring guides
 
-Use standalone proctoring to prepare, teach, and supervise a class. Start with the role you have for that class. The available classroom and device options depend on your organization's setup.
+## Set up your first class
 
-## Learners
+Start here if you’re responsible for creating the class. You’ll set the access window, choose classroom requirements, and give learners, instructors, and invigilators their own ways in.
 
-Start from the class activity in your learning platform or the invitation your organization sends you. Allow time to complete the checks shown on your joining page. Keep the class title and start time handy when you contact support.
+- [Create your first class without an LMS](create-first-class.md). Use Examina to set up the room and send individual learner invitations.
 
-## Instructors
+## Join, teach, or supervise
 
-Open your private instructor invitation for the class you are teaching. Confirm the room and check your microphone, camera, and presentation controls before learners arrive. Coordinate breaks and breakout instructions with the invigilator.
+Open the guide for your role once you have the invitation or assignment for your room.
 
-## Invigilators
+- [Join an Examina class](rightful-join-class.md). Learners start from their invitation or Canvas activity. The identity step appears when the organization requires it.
+- [Join and run a class as an instructor](instructor-run-class.md). Instructors use their private invitation. Check the room, time, and teaching controls before welcoming learners.
+- [Set up your staff account and open the classroom](instructor-staff-access.md)
+- [Run breakout rooms and return to the main classroom](instructor-breakout-rooms.md)
+- [Check the roll call for two classrooms](two-classroom-roll-call.md). Invigilators sign in to Examina with their staff account and open the classrooms they’ve been assigned.
 
-Sign in to Examina with your own staff account and open **Standalone proctoring**. Your assignment determines which classrooms you can supervise.
+## Use a learning platform
 
-[Check the roll call for two classrooms](two-classroom-roll-call.md) to switch between rooms and find learners who are expected but have yet to open the activity.
-
-## Administrators
-
-Start in Examina to manage staff and classroom requirements. For an LMS-linked class, check that the learner activity and roster correspond to the intended course and room. Decide which staff will handle participation review, exceptions, and final attendance or outcomes.
-
-[Set the expected learners for each Canvas classroom](set-room-rosters.md) when two rooms use the same course.
+- [Set up a class from Canvas](canvas-set-up-class.md). Use this path if learners should start from a Canvas module.
+- [Set the expected learners for each Canvas classroom](set-room-rosters.md). Use this after creating both linked rooms when they share one Canvas course.

@@ -2,7 +2,7 @@
 title: "Définir les apprenants attendus dans chaque classe Canvas"
 description: "Actualisez la liste des apprenants Canvas, puis définissez un groupe attendu pour chacune des deux classes dans Examina."
 translation_source: user-guides/standalone-proctoring/set-room-rosters.md
-translation_source_sha256: d8eef95595af015737ec724be74b9a325c3e57ed434905978e8f25987b1d1ba0
+translation_source_sha256: af4fb57f7a2ca4a32b1613c9a314a2eef104e58308e73400ecab220e856a28c0
 ---
 
 # Définir les apprenants attendus dans chaque classe Canvas
@@ -10,6 +10,8 @@ translation_source_sha256: d8eef95595af015737ec724be74b9a325c3e57ed434905978e8f2
 Ce guide s’adresse à l’administrateur Examina après le jumelage des deux classes avec le cours Canvas prévu. Votre intégration Canvas doit transmettre la liste et les noms des apprenants à Examina. L’exemple utilise une liste de cours pour créer deux listes d’appel, une pour la **Classe Nord** et une pour la **Classe Sud**.
 
 Sélectionnez une capture pour l’afficher en taille réelle.
+
+[Configurez la classe depuis Canvas avant de définir les apprenants attendus.](canvas-set-up-class.md)
 
 ## 1. Ouvrir la première classe et actualiser la liste
 

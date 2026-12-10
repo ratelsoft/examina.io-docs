@@ -88,8 +88,14 @@ nav:
           - Organization settings and branding: user-guides/administration/organization-settings.md
       - "Standalone proctoring":
           - "Choose your journey": user-guides/standalone-proctoring/index.md
-          - "Check the roll call for two classrooms": user-guides/standalone-proctoring/two-classroom-roll-call.md
+          - "Create your first class without an LMS": user-guides/standalone-proctoring/create-first-class.md
+          - "Join an Examina class": user-guides/standalone-proctoring/rightful-join-class.md
+          - "Join and run a class as an instructor": user-guides/standalone-proctoring/instructor-run-class.md
+          - "Set up your staff account and open the classroom": user-guides/standalone-proctoring/instructor-staff-access.md
+          - "Run breakout rooms and return to the main classroom": user-guides/standalone-proctoring/instructor-breakout-rooms.md
+          - "Set up a class from Canvas": user-guides/standalone-proctoring/canvas-set-up-class.md
           - "Set the expected learners for each Canvas classroom": user-guides/standalone-proctoring/set-room-rosters.md
+          - "Check the roll call for two classrooms": user-guides/standalone-proctoring/two-classroom-roll-call.md
   - Integrations:
       - Moodle LMS: integrations/moodle-lms.md
       - Canvas LMS: integrations/canvas-lms.md

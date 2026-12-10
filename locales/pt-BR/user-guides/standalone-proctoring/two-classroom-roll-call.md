@@ -2,7 +2,7 @@
 title: "Confira a chamada de duas salas"
 description: "Abra duas salas atribuídas a você, confira as listas, identifique quem ainda não abriu a atividade e verifique a sincronização."
 translation_source: user-guides/standalone-proctoring/two-classroom-roll-call.md
-translation_source_sha256: c3074e111b460389eef4563a58521727af740023091785bd06aa056bd7959440
+translation_source_sha256: 1d55d9be8a45d1b43222bcfb1536e10d19e3a6c21d26bf16b3819939cdb9f977
 ---
 
 # Confira a chamada de duas salas
@@ -10,6 +10,8 @@ translation_source_sha256: c3074e111b460389eef4563a58521727af740023091785bd06aa0
 Siga este tutorial como **fiscal atribuído às salas**. Antes de começar, aceite o convite para a equipe, entre com essa conta e confirme que o administrador atribuiu a você as duas salas vinculadas à plataforma de aprendizagem. As imagens mostram estudantes fictícios da **Sala Norte** e da **Sala Sul**.
 
 Selecione uma imagem para vê-la em tamanho real.
+
+[Comece pelos guias de fiscalização independente se a sala ou seu acesso ainda estiverem em configuração.](index.md)
 
 ## 1. Abra a visão combinada
 

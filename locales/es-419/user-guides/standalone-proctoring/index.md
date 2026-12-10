@@ -1,30 +1,30 @@
 ---
 title: "Guías de supervisión independiente"
-description: "Encuentra los pasos de trabajo para estudiantes, docentes, supervisores y administradores de un aula."
+description: "Configura una clase en vivo, da acceso a cada rol y sigue la guía para el estudiante, el instructor o el supervisor."
 translation_source: user-guides/standalone-proctoring/index.md
-translation_source_sha256: db7a50592451aae13a8fc5bb2eb01925088fa56375d018995160dbe3c090aa8d
+translation_source_sha256: 1ccd5538c623fde38dfc7e80d9c6e49038bdc8d98ceabcc674bcc6aed76eea4a
 ---
+
 
 # Guías de supervisión independiente
 
-Usa la supervisión independiente para preparar, impartir y supervisar una clase. Empieza por el recorrido de tu rol. Las opciones del aula y de los dispositivos dependen de la configuración de tu organización.
+## Configura tu primera clase
 
-## Estudiantes
+Empieza aquí si tienes que crear la clase. Define el periodo de acceso y los requisitos del aula y da a los estudiantes, instructores y supervisores su propia forma de entrar.
 
-Abre la actividad de la clase en tu plataforma de aprendizaje o usa la invitación de tu organización. Reserva tiempo para completar las verificaciones que aparecen en la página de ingreso. Ten a mano el título y la hora de inicio si necesitas contactar a soporte.
+- [Crea tu primera clase sin un LMS](create-first-class.md). Configura el aula en Examina y envía invitaciones individuales.
 
-## Docentes
+## Únete, imparte la clase o supervisa
 
-Abre tu invitación privada de docente para la clase que vas a impartir. Confirma el aula y revisa el micrófono, la cámara y los controles de presentación antes de que lleguen los estudiantes. Coordina las pausas y las instrucciones para las salas de grupo con el supervisor.
+Abre la guía de tu rol cuando tengas una invitación o un aula asignada.
 
-## Supervisores
+- [Únete a una clase de Examina](rightful-join-class.md). Los estudiantes comienzan desde una invitación o una actividad de Canvas. La verificación de identidad aparece si la organización la exige.
+- [Únete e imparte la clase como instructor](instructor-run-class.md). Abre tu invitación privada. Confirma el aula, el horario y los controles de enseñanza antes de recibir a los estudiantes.
+- [Configura tu cuenta de personal y abre el aula](instructor-staff-access.md)
+- [Dirige los grupos de trabajo y vuelve al aula principal](instructor-breakout-rooms.md)
+- [Revisa la lista de dos aulas](two-classroom-roll-call.md). Los supervisores inician sesión en Examina con su cuenta de personal y abren las aulas que tienen asignadas.
 
-Inicia sesión en Examina con tu propia cuenta de personal. Abre **Supervisión independiente**. Tus asignaciones determinan qué aulas puedes supervisar.
+## Usa una plataforma de aprendizaje
 
-[Revisa la lista de dos aulas](two-classroom-roll-call.md) para cambiar de aula e identificar a los estudiantes esperados que todavía no abren la actividad.
-
-## Administradores
-
-Empieza en Examina para gestionar al personal y los requisitos de la clase. Si la clase está vinculada a una plataforma de aprendizaje, confirma que la actividad y la lista de estudiantes correspondan al curso y al aula correctos. Define quién revisará la participación, resolverá las excepciones y registrará la asistencia o los resultados finales.
-
-[Define los estudiantes esperados para cada aula de Canvas](set-room-rosters.md) cuando dos aulas usan el mismo curso.
+- [Configura una clase desde Canvas](canvas-set-up-class.md). Sigue este recorrido si los estudiantes empezarán desde un módulo de Canvas.
+- [Define los estudiantes esperados para cada aula de Canvas](set-room-rosters.md). Consulta esta guía después de crear dos aulas vinculadas al mismo curso de Canvas.

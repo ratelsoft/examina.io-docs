@@ -9,6 +9,8 @@ Use this walkthrough as an Examina administrator after both classrooms have been
 
 Select a screenshot to view it at full size.
 
+[Set up the classroom from Canvas before setting the expected learners.](canvas-set-up-class.md)
+
 ## 1. Open the first classroom and refresh the list
 
 In **Standalone proctoring**, choose the **North classroom** session.

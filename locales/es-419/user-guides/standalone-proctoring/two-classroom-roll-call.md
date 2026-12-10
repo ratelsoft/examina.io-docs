@@ -2,7 +2,7 @@
 title: "Revisa la lista de dos aulas"
 description: "Abre tus dos aulas asignadas, verifica quién debe asistir, identifica a quienes todavía no abren la actividad y comprueba la última sincronización."
 translation_source: user-guides/standalone-proctoring/two-classroom-roll-call.md
-translation_source_sha256: c3074e111b460389eef4563a58521727af740023091785bd06aa056bd7959440
+translation_source_sha256: 1d55d9be8a45d1b43222bcfb1536e10d19e3a6c21d26bf16b3819939cdb9f977
 ---
 
 # Revisa la lista de dos aulas
@@ -10,6 +10,8 @@ translation_source_sha256: c3074e111b460389eef4563a58521727af740023091785bd06aa0
 Sigue este recorrido como **supervisor asignado**. Antes de empezar, acepta tu invitación de personal, inicia sesión con esa cuenta y verifica que el administrador te haya asignado las dos aulas vinculadas a la plataforma de aprendizaje. Las capturas muestran estudiantes ficticios del **Aula Norte** y del **Aula Sur**.
 
 Selecciona una captura para verla en tamaño completo.
+
+[Empieza por las guías de supervisión independiente si el aula o tu acceso todavía se están configurando.](index.md)
 
 ## 1. Abre la vista combinada
 

@@ -9,6 +9,8 @@ Use this walkthrough as an **assigned invigilator**. Before you start, accept yo
 
 Select a screenshot to view it at full size.
 
+[Start with the standalone proctoring guides if your classroom or access assignment is still being set up.](index.md)
+
 ## 1. Open the combined view
 
 In the Examina sidebar, choose **Standalone proctoring**. Check that both expected class titles appear in the sessions list. If one is missing, ask the administrator to check your room assignment before class begins.

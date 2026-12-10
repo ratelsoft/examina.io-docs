@@ -1,30 +1,30 @@
 ---
 title: "Guides de surveillance indépendante"
-description: "Trouvez la marche à suivre pour les apprenants, les formateurs, les surveillants et les administrateurs."
+description: "Configurez une classe en direct, donnez le bon accès à chaque rôle et suivez le parcours qui vous concerne."
 translation_source: user-guides/standalone-proctoring/index.md
-translation_source_sha256: db7a50592451aae13a8fc5bb2eb01925088fa56375d018995160dbe3c090aa8d
+translation_source_sha256: 1ccd5538c623fde38dfc7e80d9c6e49038bdc8d98ceabcc674bcc6aed76eea4a
 ---
+
 
 # Guides de surveillance indépendante
 
-La surveillance indépendante vous aide à préparer, à animer et à surveiller une classe. Commencez par le parcours correspondant à votre rôle. Les options de classe et d’appareil varient selon les paramètres de votre organisation.
+## Configurer votre première classe
 
-## Apprenants
+Commencez ici si vous créez la classe. Vous définirez la période d’accès et les exigences, puis vous donnerez aux apprenants, aux enseignants et aux surveillants leur propre accès.
 
-Ouvrez l’activité de la classe dans votre plateforme d’apprentissage ou suivez l’invitation de votre organisation. Prévoyez du temps pour terminer les vérifications affichées sur la page d’accès. Si vous communiquez avec le soutien, ayez le titre et l’heure de début de la classe sous la main.
+- [Créer votre première classe sans plateforme de formation](create-first-class.md). Configurez la salle dans Examina et envoyez des invitations individuelles.
 
-## Formateurs
+## Rejoindre, enseigner ou surveiller
 
-Ouvrez votre invitation privée de formateur pour la classe que vous animez. Vérifiez la salle, votre microphone, votre caméra et les commandes de présentation avant l’arrivée des apprenants. Coordonnez les pauses et les consignes de sous-groupes avec le surveillant.
+Ouvrez le guide correspondant à votre rôle après avoir reçu une invitation ou une affectation à une salle.
 
-## Surveillants
+- [Rejoindre une classe Examina](rightful-join-class.md). Les apprenants partent de leur invitation ou d’une activité Canvas. La vérification d’identité s’affiche si l’organisation l’exige.
+- [Rejoindre et animer une classe comme enseignant](instructor-run-class.md). Les enseignants ouvrent leur invitation privée. Vérifiez la salle, l’horaire et les commandes avant d’accueillir les apprenants.
+- [Configurer son compte membre du personnel et ouvrir la salle](instructor-staff-access.md)
+- [Animer des sous-groupes et revenir dans la salle principale](instructor-breakout-rooms.md)
+- [Faire l’appel dans deux classes](two-classroom-roll-call.md). Les surveillants se connectent à Examina avec leur compte du personnel et ouvrent les salles qui leur sont attribuées.
 
-Connectez-vous à Examina avec votre propre compte du personnel, puis ouvrez **Surveillance indépendante**. Vos affectations déterminent les classes que vous pouvez surveiller.
+## Utiliser une plateforme de formation
 
-[Faites l’appel dans deux classes](two-classroom-roll-call.md) pour passer d’une salle à l’autre et repérer les apprenants attendus qui n’ont pas encore ouvert l’activité.
-
-## Administrateurs
-
-Commencez dans Examina pour gérer le personnel et les exigences de la classe. Pour une classe liée à une plateforme d’apprentissage, vérifiez que l’activité et la liste correspondent au cours et à la salle prévus. Déterminez qui examinera la participation, traitera les exceptions et établira l’assiduité ou les résultats finaux.
-
-[Définissez les apprenants attendus dans chaque classe Canvas](set-room-rosters.md) lorsque deux salles utilisent le même cours.
+- [Configurer une classe depuis Canvas](canvas-set-up-class.md). Suivez ce parcours si les apprenants partent d’un module Canvas.
+- [Définir les apprenants attendus dans chaque classe Canvas](set-room-rosters.md). Utilisez ce guide après la création des deux salles reliées au même cours Canvas.
