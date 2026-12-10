@@ -86,6 +86,10 @@ nav:
           - Users and account roles: user-guides/administration/users-and-roles.md
           - Circles and permissions: user-guides/administration/circles-and-permissions.md
           - Organization settings and branding: user-guides/administration/organization-settings.md
+      - "Standalone proctoring":
+          - "Choose your journey": user-guides/standalone-proctoring/index.md
+          - "Check the roll call for two classrooms": user-guides/standalone-proctoring/two-classroom-roll-call.md
+          - "Set the expected learners for each Canvas classroom": user-guides/standalone-proctoring/set-room-rosters.md
   - Integrations:
       - Moodle LMS: integrations/moodle-lms.md
       - Canvas LMS: integrations/canvas-lms.md

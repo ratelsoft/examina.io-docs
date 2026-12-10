@@ -48,6 +48,10 @@ nav:
           - Utilisateurs et rôles de compte: user-guides/administration/users-and-roles.md
           - Cercles et autorisations: user-guides/administration/circles-and-permissions.md
           - Paramètres et identité visuelle de l'organisation: user-guides/administration/organization-settings.md
+      - "Surveillance indépendante":
+          - "Choisir votre parcours": user-guides/standalone-proctoring/index.md
+          - "Faire l’appel dans deux classes": user-guides/standalone-proctoring/two-classroom-roll-call.md
+          - "Définir les apprenants attendus dans chaque classe Canvas": user-guides/standalone-proctoring/set-room-rosters.md
   - Intégrations:
       - Moodle LMS: integrations/moodle-lms.md
       - Canvas LMS: integrations/canvas-lms.md

@@ -52,6 +52,10 @@ nav:
           - المستخدمون وأدوار الحساب: user-guides/administration/users-and-roles.md
           - الدوائر والأذونات: user-guides/administration/circles-and-permissions.md
           - إعدادات المؤسسة وهويتها: user-guides/administration/organization-settings.md
+      - "المراقبة المستقلة":
+          - "اختر مسارك": user-guides/standalone-proctoring/index.md
+          - "تحقّق من قائمة المتعلمين في قاعتين": user-guides/standalone-proctoring/two-classroom-roll-call.md
+          - "تحديد المتعلمين المتوقع حضورهم في كل قاعة Canvas": user-guides/standalone-proctoring/set-room-rosters.md
   - التكاملات:
       - Moodle LMS: integrations/moodle-lms.md
       - Canvas LMS: integrations/canvas-lms.md
