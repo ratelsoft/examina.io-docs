@@ -48,6 +48,16 @@ nav:
           - Usuários e funções da conta: user-guides/administration/users-and-roles.md
           - Círculos e permissões: user-guides/administration/circles-and-permissions.md
           - Configurações e identidade da organização: user-guides/administration/organization-settings.md
+      - "Fiscalização independente":
+          - "Escolha seu percurso": user-guides/standalone-proctoring/index.md
+          - "Crie sua primeira aula sem um LMS": user-guides/standalone-proctoring/create-first-class.md
+          - "Entre em uma aula no Examina": user-guides/standalone-proctoring/rightful-join-class.md
+          - "Entre e conduza a aula como instrutor": user-guides/standalone-proctoring/instructor-run-class.md
+          - "Configure sua conta de equipe e abra a sala": user-guides/standalone-proctoring/instructor-staff-access.md
+          - "Conduza as salas de apoio e volte à sala principal": user-guides/standalone-proctoring/instructor-breakout-rooms.md
+          - "Configure uma aula pelo Canvas": user-guides/standalone-proctoring/canvas-set-up-class.md
+          - "Defina os estudantes esperados para cada sala do Canvas": user-guides/standalone-proctoring/set-room-rosters.md
+          - "Confira a chamada de duas salas": user-guides/standalone-proctoring/two-classroom-roll-call.md
   - Integrações:
       - Moodle LMS: integrations/moodle-lms.md
       - Canvas LMS: integrations/canvas-lms.md

@@ -48,6 +48,16 @@ nav:
           - Usuarios y roles de cuenta: user-guides/administration/users-and-roles.md
           - Círculos y permisos: user-guides/administration/circles-and-permissions.md
           - Configuración e identidad de la organización: user-guides/administration/organization-settings.md
+      - "Supervisión independiente":
+          - "Elige tu recorrido": user-guides/standalone-proctoring/index.md
+          - "Crea tu primera clase sin un LMS": user-guides/standalone-proctoring/create-first-class.md
+          - "Únete a una clase de Examina": user-guides/standalone-proctoring/rightful-join-class.md
+          - "Únete e imparte la clase como instructor": user-guides/standalone-proctoring/instructor-run-class.md
+          - "Configura tu cuenta de personal y abre el aula": user-guides/standalone-proctoring/instructor-staff-access.md
+          - "Dirige los grupos de trabajo y vuelve al aula principal": user-guides/standalone-proctoring/instructor-breakout-rooms.md
+          - "Configura una clase desde Canvas": user-guides/standalone-proctoring/canvas-set-up-class.md
+          - "Define los estudiantes esperados para cada aula de Canvas": user-guides/standalone-proctoring/set-room-rosters.md
+          - "Revisa la lista de dos aulas": user-guides/standalone-proctoring/two-classroom-roll-call.md
   - Integraciones:
       - Moodle LMS: integrations/moodle-lms.md
       - Canvas LMS: integrations/canvas-lms.md
